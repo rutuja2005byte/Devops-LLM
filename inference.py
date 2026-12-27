@@ -1,3 +1,12 @@
+from pathlib import Path
+from huggingface_hub import snapshot_download
+
+adapter = "artifacts/adapter"
+
+if not Path(adapter).is_dir():
+    adapter = snapshot_download(
+        repo_id="rutuja2005byte/fine-tuning"
+    )
 from peft import PeftModel
 from common import get_tokenizer, load_base, generate_answer
 from prepare_data import SYSTEM

@@ -35,7 +35,7 @@ The base model and fine-tuned model are evaluated on DevOps
 questions using technical correctness, command accuracy,
 safety, and response clarity.
 
-![Model Evaluation](assets/img1.png)
+![Model Evaluation](assets/img1.webp)
 
 ## Live Inference
 
@@ -43,7 +43,7 @@ The fine-tuned model generates contextual responses to DevOps
 questions, including Kubernetes troubleshooting, Docker,
 and CI/CD workflows.
 
-![Live Inference](assets/img2.png)
+![Live Inference](assets/img2.webp)
 
 ## Tech Stack
 
@@ -97,7 +97,7 @@ Fine-Tune-/
 The fine-tuned LoRA adapter and tokenizer are published
 on Hugging Face for reusable inference and integration.
 
-![Hugging Face Model](assets/img3.png)
+![Hugging Face Model](assets/img3.webp)
 
 [Access the Model](https://huggingface.co/rutuja2005byte/Fine-tuning)
 
